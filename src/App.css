@@ -1,0 +1,395 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/*navbar*/
+.nav{
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  background-color: black;
+}
+.nav-links ul{
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  margin-left: 130%;
+  color: white;
+}
+a{
+  text-decoration: none;
+  text-align: right;
+  color: white;
+}
+a:hover{
+  color: orangered;
+  transform: scale(1.1);
+}
+.cv{
+  border-radius: 8px;
+  color: black;
+  background-color: white;
+  transition-duration:0.4s;
+  font-size: 25px;
+  margin-left: -50%;
+  padding: 1%;
+}
+.cv:hover{
+  background-color: orangered;
+  color: white;
+  transform: scale(1.1);
+}
+.wrapper{
+  display: flex;
+  align-items: center;
+}
+/*home*/
+#home{
+  /* display: flex; */
+  font-family: sans-serif;
+  padding: 2%;
+  display: block;
+}
+.heading{
+  width:35%;
+  margin-left: 10%;
+  margin-top: 10%;
+  letter-spacing: 6px;
+  word-spacing: 5px;
+  gap: 50px;
+  font-size: 23px;
+}
+.image{
+  margin-left: 50%;
+  margin-top: -35%;
+}
+.learn{
+  border-radius: 8px;
+  color: white;
+  background-color: black;
+  transition-duration:0.4s;
+  font-size: 25px;
+  padding: 2%;
+  margin-left: 150px;
+  margin-top: 30px;
+  border: none;
+}
+.learn:hover{
+  background-color: orangered;
+  color: white;
+  transform: scale(1.1);
+}
+/*about*/
+#about{
+  display: flex;
+  padding: 2%;
+  font-size: 20px;
+  margin-top: 5%;
+  font-family: sans-serif;
+}
+h3{
+  margin-left: 300px;
+  margin-top: 140px; 
+  font-size: 45px;
+  width: 55%;
+  font-weight: bold;
+  color: orangered;
+  word-spacing: 8px;
+  letter-spacing: 2px;
+}
+.lorem{
+  width: 50%;
+  text-align: justify;
+  margin-left: 350px;
+  word-spacing: 5px;
+  letter-spacing: 2px;
+}
+span{
+  color: orangered;
+  margin-left: 50px;
+  text-shadow: 2px 2px 5px orangered;
+}
+.hr1{
+  width: 35px;
+  margin-left: 400px;
+  margin-top: 0px;
+  border: 3px solid orangered;
+}
+/*contact*/
+#contact{
+  margin-left: 500px;
+  margin-top: 100px;
+}
+.hello{
+  border-radius: 8px;
+  color: white;
+  background-color: black;
+  transition-duration:0.4s;
+  font-size: 25px;
+  padding: 1%;
+  margin-left: 180px;
+  margin-top: 30px;
+  border: none;
+}
+.hello:hover{
+  background-color: orangered;
+  color: white;
+  transform: scale(1.1);
+}
+hr{
+  width: 60%;
+  border: 1px solid black;
+  margin-left: -70px;
+  margin-top: 20px;
+}
+.icons{
+  font-size: 60px;
+  width: 100%;
+  height: 30vh;
+  margin-top: 50px;
+}
+.git{
+  color: black;
+  margin-left: 50px;
+}
+.git:hover{
+  color: gray;
+  transform: scale(1.1);
+}
+.book{
+  color: black;
+  margin-left: 50px;
+}
+.book:hover{
+  color: blue;
+  transform: scale(1.1);
+}
+.linked{
+  color: black;
+  margin-left: 50px;
+}
+.linked:hover{
+  color: blue;
+  transform: scale(1.1);
+}
+.app{
+  color: black;
+  margin-left: 50px;
+}
+.app:hover{
+  color: green;
+  transform: scale(1.1);
+}
+/*footer*/
+em{
+  color:orangered;
+}
+h4{
+  font-size: 18px;
+  margin-left: 350px;
+  margin-bottom: 30px;
+  margin-top: 50px;
+}
+/*projects*/
+.image1{
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+}
+.product-card{
+  width:350px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 60vh;
+  object-fit: fit;
+}
+.product-card:hover{
+  transform: scale(1.1);
+}
+
+.app-container{
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: black;
+  padding: 1%;
+  margin-top: 100px;
+  margin-left: 150px;
+}
+h2{
+  font-size: 45px;
+  font-weight: bold;
+  color: orangered;
+  word-spacing: 8px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-top: 100px;
+}
+.view{
+  text-align: center;
+  margin-top: 50px;
+  font-size: 20px;
+}
+.view:hover{
+  color: orangered;
+}
+.arrow{
+  margin-top: 20px;
+  margin-left: 30px;
+  font-size: 25px;
+  width: 50px;
+}
+
+.describe{
+  width: 100%;
+}
+.web{
+  display: flex;
+  gap: 100px;
+  font-size: 18px;
+  margin-top: 30px;
+}
+/*skills*/
+.skills-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  margin: 50px;
+  margin-left: 200px;
+}
+#skills{
+  /* background-color: black; */
+  height: 150vh;
+  
+}
+.skills-list{
+  display: flex;
+  margin-left: 100px;
+}
+ul li{
+  list-style: none;
+}
+#html{
+  border: 1px solid white;
+  width:500px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 43vh;
+  object-fit: fit;
+  margin-left: 50px;
+}
+.code{
+  color: black;
+  font-size: 28px;
+  margin-left: 30px;
+  margin-top: -40px;
+}
+#css{
+  width:500px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 53vh;
+  object-fit: fit;
+}
+.code{
+  color: black;
+  font-size: 28px;
+  margin-left: 30px;
+  margin-top: -40px;
+}
+#js{
+  width:500px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 53vh;
+  object-fit: fit;
+}
+#java{
+  width:500px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 53vh;
+  object-fit: fit;
+}
+#bs{
+  width:500px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 53vh;
+  object-fit: fit;
+}
+#react{
+  width:500px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 53vh;
+  object-fit: fit;
+} 
+.skill-card{
+  width:300px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  margin: 2rem auto;
+  transition-duration: 0.4s;
+  height: 53vh;
+  object-fit: fit;
+}
+.skill-card:hover{
+  transform: scale(1.1);
+}
+.image2{
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+/* #describe1{
+  word-spacing: 2%;
+  text-align: justify;
+} */
+
+
+
