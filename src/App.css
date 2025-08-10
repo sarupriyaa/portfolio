@@ -12,6 +12,10 @@
   justify-content: center;
   font-size: 25px;
   background-color: black;
+  position: sticky; 
+  top: 0;
+  z-index: 100;
+  
 }
 .nav-links ul{
   display: flex;
@@ -121,8 +125,45 @@ span{
 }
 /*contact*/
 #contact{
-  margin-left: 500px;
-  margin-top: 100px;
+  /* margin-left: 500px; */
+  margin-top: 40px;
+}
+.contact-desc{
+  padding: 1%;
+  font-size: large;
+  font-weight: 300;
+  margin-left: 30rem;
+
+  }
+.contact-form{
+  margin: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90w;
+  max-width: 60rem;
+  margin-left: 18rem;
+  margin-top: 50px;
+}
+.name, .email, .msg{
+  font-size: medium;
+  width: 100%;
+  max-width: 40rem;
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  color: white;
+  border-radius: 0.5rem;
+  background: rgb(40, 40, 40);
+}
+.submitbtn{
+  background:black;
+  color: white;
+  font-size: 20px;
+  border: none;
+  padding: 0.75rem 3.5rem;
+  border-radius: 0.5rem;
+  margin: 2rem;
 }
 .hello{
   border-radius: 8px;
@@ -143,7 +184,7 @@ span{
 hr{
   width: 60%;
   border: 1px solid black;
-  margin-left: -70px;
+  margin-left: 20rem;
   margin-top: 20px;
 }
 .icons{
@@ -151,6 +192,7 @@ hr{
   width: 100%;
   height: 30vh;
   margin-top: 50px;
+    text-align: center;
 }
 .git{
   color: black;
@@ -184,16 +226,26 @@ hr{
   color: green;
   transform: scale(1.1);
 }
+.me{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 40px;
+  text-align: center;
+}
 /*footer*/
 em{
   color:orangered;
 }
-h4{
+#footer{
+  width: 100w;
+  height: 4rem;
+  text-align: center;
+}
+/* h4{
   font-size: 18px;
   margin-left: 350px;
   margin-bottom: 30px;
   margin-top: 50px;
-}
+} */
 /*projects*/
 .image1{
   width: 100%;

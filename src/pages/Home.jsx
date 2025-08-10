@@ -25,10 +25,8 @@ const Home = () => {
         <p className='lorem'>
           I'm a passionate Front-end-developer with a strong eye for design and a deep love for building responsive, user-friendly websites and applications. 
           With hands-on experience in HTML, CSS, JavaScript, Bootstrap and React, I focus on writing clean, maintainable code and delivering engaging user experiences.
-          <p>
             I enjoy turning complex problems into simple, elegant solutions. Whether it's building from scratch or improving existing projects, I take pride in crafting
             interfaces that are both beautiful and functional. I'm always eager to learn new tools, and best practices to stay current in the fast moving world of web-development.
-          </p>
         </p>
       </div>
     </div>
@@ -67,7 +65,15 @@ const Home = () => {
       </section>
     </div>
     <div id='contact'>
-          <button className='hello'>Say hello!</button>
+      <h1 className='me'>Contact me</h1>
+      <span className="contact-desc">Please fill out the form below to discuss any work opportunities.</span>
+      <form action="" className='contact-form'>
+            <input type="text" name="name" id="" className="name" placeholder='Name' />
+            <input type="email" name="email" id="" className="email" placeholder='Email' />
+            <textarea name="message" id="" rows={5} className='msg'>Your message</textarea>
+            <button type='submit ' className="submitbtn">Submit</button>
+      </form>
+          {/* <button className='hello'>Say hello!</button> */}
           <hr />
           <div className='icons'>
             <a href="https://www.linkedin.com/" className='git'><FaGithub /></a>
